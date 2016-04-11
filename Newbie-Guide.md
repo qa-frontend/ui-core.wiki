@@ -1,7 +1,9 @@
 ### Библия на русском:
 - http://htmlbook.ru/
+
 ### Интерактивный онлайн курс:
 - https://htmlacademy.ru/courses/4/run/1
+
 ### Что нужно знать: 
 - https://m.habrahabr.ru/post/231855/
 - http://frontender.info/a-baseline-for-front-end-developers/
